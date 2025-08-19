@@ -1,0 +1,402 @@
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_001_HR_crop_1.jpg
+caption: A no smoking sign on a wall.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.38it/s]
+len inf_time: 1
+avg inf time:  6.5293662109375
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_001_HR_crop_1.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_013_HR_crop_2.jpg
+caption: A statue of a woman is in front of a building.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.60it/s]
+len inf_time: 2
+avg inf time:  6.474072021484375
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_013_HR_crop_2.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_027_HR_crop_0.jpg
+caption: A traffic light is hanging from a pole.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.56it/s]
+len inf_time: 3
+avg inf time:  6.385133138020834
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_027_HR_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_033_HR_crop_0.jpg
+caption: A purple background with a white word "Floor" written on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.55it/s]
+len inf_time: 4
+avg inf time:  6.5106441650390625
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_033_HR_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_12_x4_13_crop_0.jpg
+caption: A green sign with white letters.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.51it/s]
+len inf_time: 5
+avg inf time:  6.3896203125
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_12_x4_13_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_12_x4_14_crop_0.jpg
+caption: A green exit sign on a wall.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.44it/s]
+len inf_time: 6
+avg inf time:  6.341416422526041
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_12_x4_14_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_12_x4_23_crop_0.jpg
+caption: A black and white sign that says "Biblicar.".
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.39it/s]
+len inf_time: 7
+avg inf time:  6.404099958147321
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_12_x4_23_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_12_x4_24_crop_0.jpg
+caption: A black sign with white letters that says "Park".
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.35it/s]
+len inf_time: 8
+avg inf time:  6.423584350585937
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_12_x4_24_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_12_x4_5_crop_0.jpg
+caption: A green exit sign with a walking figure on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.35it/s]
+len inf_time: 9
+avg inf time:  6.427420572916666
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_12_x4_5_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_19_x4_51_crop_0.jpg
+caption: A wooden shelf with a book on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.33it/s]
+len inf_time: 10
+avg inf time:  6.418551611328124
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_19_x4_51_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_21_x4_16_crop_0.jpg
+caption: A brick wall with a sign on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.32it/s]
+len inf_time: 11
+avg inf time:  6.4022808948863625
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_21_x4_16_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_21_x4_5_crop_0.jpg
+caption: A blue sign with white letters that says SenseTime.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.28it/s]
+len inf_time: 12
+avg inf time:  6.417540608723957
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_21_x4_5_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_21_x4_9_crop_0.jpg
+caption: A green sign with Chinese writing on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.24it/s]
+len inf_time: 13
+avg inf time:  6.408648850661057
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_21_x4_9_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_24_x4_21_crop_0.jpg
+caption: A blue sign with the word Deliforce on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.23it/s]
+len inf_time: 14
+avg inf time:  6.432350481305803
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_24_x4_21_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_24_x4_31_crop_0.jpg
+caption: A white box with a green label on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.21it/s]
+len inf_time: 15
+avg inf time:  6.431193815104166
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_24_x4_31_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_24_x4_38_crop_0.jpg
+caption: A white piece of paper with a company logo on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.19it/s]
+len inf_time: 16
+avg inf time:  6.445692932128906
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_24_x4_38_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_24_x4_40_crop_0.jpg
+caption: A white box with a barcode on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.15it/s]
+len inf_time: 17
+avg inf time:  6.4443841911764705
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_24_x4_40_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_26_x4_10_crop_0.jpg
+caption: A red fire alarm box on a wall.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.18it/s]
+len inf_time: 18
+avg inf time:  6.439508897569444
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_26_x4_10_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_26_x4_18_crop_0.jpg
+caption: A wooden wall with two red switches.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.10it/s]
+len inf_time: 19
+avg inf time:  6.435574193050987
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_26_x4_18_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_26_x4_19_crop_0.jpg
+caption: A red and white thermostat on a wooden wall.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.13it/s]
+len inf_time: 20
+avg inf time:  6.44700693359375
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_26_x4_19_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_28_x4_29_crop_0.jpg
+caption: Two numbers are displayed on a screen.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.09it/s]
+len inf_time: 21
+avg inf time:  6.438808314732142
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_28_x4_29_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_28_x4_32_crop_0.jpg
+caption: A yellow sign with the number 166 on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.18it/s]
+len inf_time: 22
+avg inf time:  6.45198037997159
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_28_x4_32_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_28_x4_38_crop_0.jpg
+caption: Two numbers are displayed on a screen.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.04it/s]
+len inf_time: 23
+avg inf time:  6.445237325917119
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_28_x4_38_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_28_x4_47_crop_0.jpg
+caption: Two numbers 613 and 611 are displayed.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.08it/s]
+len inf_time: 24
+avg inf time:  6.4658953450520835
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_28_x4_47_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_29_x4_26_crop_0.jpg
+caption: A silver car with the word DONENELLI on the back.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.11it/s]
+len inf_time: 25
+avg inf time:  6.4927243164062505
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_29_x4_26_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_29_x4_39_crop_0.jpg
+caption: A bottle of ink is sitting on a table.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.07it/s]
+len inf_time: 26
+avg inf time:  6.500765869140626
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_29_x4_39_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_30_x4_40_crop_0.jpg
+caption: A sign that says "Calm and carry" is on a wall.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.08it/s]
+len inf_time: 27
+avg inf time:  6.520746021412037
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_30_x4_40_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_30_x4_44_crop_0.jpg
+caption: A cup of coffee on a tray.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.07it/s]
+len inf_time: 28
+avg inf time:  6.516220057896206
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_30_x4_44_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_31_x4_32_crop_0.jpg
+caption: A stack of books on a shelf.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.05it/s]
+len inf_time: 29
+avg inf time:  6.512030071390087
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_31_x4_32_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_31_x4_52_crop_0.jpg
+caption: A book titled Water Make.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:05<00:00,  9.99it/s]
+len inf_time: 30
+avg inf time:  6.4988813313802085
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_31_x4_52_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_31_x4_8_crop_0.jpg
+caption: A picture of a black and yellow sign.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.04it/s]
+len inf_time: 31
+avg inf time:  6.496289377520162
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_31_x4_8_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_32_x4_21_crop_0.jpg
+caption: A sign on a wall that says "ice coffee".
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.06it/s]
+len inf_time: 32
+avg inf time:  6.5005869293212895
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_32_x4_21_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_32_x4_23_crop_0.jpg
+caption: A coffee cup with a bow tie on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.03it/s]
+len inf_time: 33
+avg inf time:  6.499995561079546
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_32_x4_23_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_33_x4_33_crop_0.jpg
+caption: A black background with white text reading "Arabica beans, the day with 'coffee'".
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.15it/s]
+len inf_time: 34
+avg inf time:  6.5418773408777575
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_33_x4_33_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_34_x4_12_crop_0.jpg
+caption: A can of soda is sitting on a shelf.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.00it/s]
+len inf_time: 35
+avg inf time:  6.547221651785715
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_34_x4_12_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_34_x4_17_crop_0.jpg
+caption: A bottle of wine and a wine glass are on a shelf.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.08it/s]
+len inf_time: 36
+avg inf time:  6.5602175971137155
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_34_x4_17_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_34_x4_31_crop_0.jpg
+caption: A digital scale is hanging on a wall.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.02it/s]
+len inf_time: 37
+avg inf time:  6.558316234691723
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_34_x4_31_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_34_x4_3_crop_0.jpg
+caption: A bottle of beer is sitting on a shelf.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.04it/s]
+len inf_time: 38
+avg inf time:  6.56492085988898
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_34_x4_3_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_35_x4_14_crop_0.jpg
+caption: A row of beer bottles lined up on a wooden shelf.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.05it/s]
+len inf_time: 39
+avg inf time:  6.578990760216347
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_35_x4_14_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_35_x4_53_crop_0.jpg
+caption: A bunch of silverware in a box.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.03it/s]
+len inf_time: 40
+avg inf time:  6.575200476074218
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_35_x4_53_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_36_x4_39_crop_0.jpg
+caption: A red sign with white letters that says "help and comfort".
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.02it/s]
+len inf_time: 41
+avg inf time:  6.581700671684451
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_36_x4_39_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_37_x4_45_crop_0.jpg
+caption: A black background with a logo for the Electric Oven.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.05it/s]
+len inf_time: 42
+avg inf time:  6.5858968680245535
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_37_x4_45_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_41_x4_20_crop_0.jpg
+caption: A book cover with the title Shakespeare.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:05<00:00, 10.00it/s]
+len inf_time: 43
+avg inf time:  6.5799750408793605
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_41_x4_20_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_5_x4_40_crop_0.jpg
+caption: A red car with a yellow emblem on the hood.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.02it/s]
+len inf_time: 44
+avg inf time:  6.586329967151989
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_5_x4_40_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_6_x4_23_crop_0.jpg
+caption: A white license plate with the letters EH on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:05<00:00,  9.99it/s]
+len inf_time: 45
+avg inf time:  6.5894142686631945
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_6_x4_23_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_6_x4_24_crop_0.jpg
+caption: A license plate on a red object.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:05<00:00,  9.98it/s]
+len inf_time: 46
+avg inf time:  6.5838516580332875
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_6_x4_24_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_7_x4_23_crop_0.jpg
+caption: A sign with a phone number on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:05<00:00,  9.99it/s]
+len inf_time: 47
+avg inf time:  6.580668249251994
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_7_x4_23_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_7_x4_31_crop_0.jpg
+caption: A black and white photo of a building with a phone number on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:04<00:00, 10.00it/s]
+len inf_time: 48
+avg inf time:  6.59091889444987
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_7_x4_31_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_8_x4_22_crop_0.jpg
+caption: A gold emblem on the side of a car.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:05<00:00,  9.99it/s]
+len inf_time: 49
+avg inf time:  6.592312978316326
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_8_x4_22_crop_0.png
+load lq: /home/cvlab08/projects/data2/text_restoration/real_benchmark_full/LQ50/Canon_8_x4_40_crop_0.jpg
+caption: A sign with foreign writing on it.
+Model parameters: 1666.75M
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:05<00:00,  9.99it/s]
+len inf_time: 50
+avg inf time:  6.586943583984375
+------------------------------
+save result to results/realtext_LQ50_v21/Canon_8_x4_40_crop_0.png
+Total validation time: 329.3471791992188 seconds
+Average validation time: 6.586943583984375 seconds

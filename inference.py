@@ -110,7 +110,7 @@ def parse_args() -> Namespace:
     parser.add_argument(
         "--steps",
         type=int,
-        default=10,
+        default=50,
         help="Sampling steps. More steps, more details.",
     )
     parser.add_argument(

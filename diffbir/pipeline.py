@@ -97,11 +97,12 @@ class Pipeline:
         bs, _, h0, w0 = cond_img.shape
         # 1. Pad condition image for VAE encoding (scale factor = 8)
         # 1.1 Whether or not tiled inference is used, the input image size for the VAE must be a multiple of 8.
-        if not vae_encoder_tiled and not cldm_tiled:
+        if not vae_encoder_tiled and not cldm_tiled:    # t
             # For backward capability, pad condition to be multiples of 64
-            cond_img = pad_to_multiples_of(cond_img, multiple=64)
+            cond_img = pad_to_multiples_of(cond_img, multiple=64)   
         else:
             cond_img = pad_to_multiples_of(cond_img, multiple=8)
+        print(f' after padded shape: ', cond_img.shape)
         # 1.2 Check vae encoder tile size
         if vae_encoder_tiled and (
             cond_img.size(2) < vae_encoder_tile_size
@@ -113,6 +114,7 @@ class Pipeline:
         if vae_encoder_tiled:
             if vae_encoder_tile_size % 8 != 0:
                 raise ValueError("VAE encoder tile size must be a multiple of 8")
+        
         with VRAMPeakMonitor("encoding condition image"):
             cond = self.cldm.prepare_condition(
                 cond_img,
@@ -127,6 +129,7 @@ class Pipeline:
                 vae_encoder_tile_size,
             )
         h1, w1 = cond["c_img"].shape[2:]
+        print('c_img h1,w1 ', h1,w1)
         # 2. Pad condition latent for U-Net inference (scale factor = 8)
         # 2.1 Check cldm tile size
         if cldm_tiled and (h1 < cldm_tile_size // 8 or w1 < cldm_tile_size // 8):
@@ -142,7 +145,9 @@ class Pipeline:
             if cldm_tile_size % 64 != 0:
                 raise ValueError("Diffusion tile size must be a multiple of 64")
         h2, w2 = cond["c_img"].shape[2:]
+        print('c_img h2 , w2 ', h2,w2)
         # 3. Prepare start point of sampling
+        breakpoint()
         if start_point_type == "cond":
             x_0 = cond["c_img"]
             x_T = self.diffusion.q_sample(
@@ -199,6 +204,23 @@ class Pipeline:
             )
         else:
             raise NotImplementedError(sampler_type)
+        breakpoint()
+        
+        tot_param = sum(p.numel() for p in self.cldm.parameters()) / 1e6
+        print(f'Model parameters: {tot_param:.2f}M')
+        
+        unet = sum(p.numel() for p in self.cldm.unet.parameters()) / 1e6
+        vae = sum(p.numel() for p in self.cldm.vae.parameters()) / 1e6 
+        clip = sum(p.numel() for p in self.cldm.clip.parameters()) / 1e6 
+        controlnet = sum(p.numel() for p in self.cldm.controlnet.parameters()) / 1e6
+        print(f'UNet parameters: {unet:.2f}M')
+        print(f'VAE parameters: {vae:.2f}M')
+        print(f'CLIP parameters: {clip:.2f}M')
+        print(f'ControlNet parameters: {controlnet:.2f}M') 
+        print(f'total parameters: {unet + vae + clip + controlnet:.2f}M') 
+        
+        # breakpoint()
+        
         with VRAMPeakMonitor("sampling"):
             z = sampler.sample(
                 model=self.cldm,
@@ -228,7 +250,8 @@ class Pipeline:
                 vae_decoder_tiled,
                 vae_decoder_tile_size // 8,
             )
-        x = x[:, :, :h0, :w0]
+
+        x = x[:, :, :h0, :w0]   # 여기서 Padding을 다시 없애주는구나 ! 
         self.cldm.control_scales = control_scales
         return x
 
@@ -270,6 +293,8 @@ class Pipeline:
             .contiguous()
         )
         self.set_output_size(lq_tensor.size())
+        print('input img shape: ', lq_tensor.shape)
+        breakpoint()
         with VRAMPeakMonitor("applying cleaner"):
             cond_img = self.apply_cleaner(
                 lq_tensor, cleaner_tiled, cleaner_tile_size, cleaner_tile_stride
@@ -278,6 +303,7 @@ class Pipeline:
             "The resolution of stage-1 model output should be greater than 512, "
             "since it will be used as condition for stage-2 model."
         )
+        print('cleaned img shape: ', cond_img.shape)
         sample = self.apply_cldm(
             cond_img,
             steps,
@@ -303,12 +329,14 @@ class Pipeline:
             eta,
             order,
         )
+        breakpoint()
         sample = F.interpolate(
             wavelet_reconstruction((sample + 1) / 2, cond_img),
             size=self.output_size,
             mode="bicubic",
             antialias=True,
         )
+        breakpoint()
         sample = (
             (sample * 255.0)
             .clamp(0, 255)
@@ -318,6 +346,7 @@ class Pipeline:
             .cpu()
             .numpy()
         )
+        # breakpoint()
         return sample
 
 
@@ -371,9 +400,11 @@ class SwinIRPipeline(Pipeline):
     def apply_cleaner(
         self, lq: torch.Tensor, tiled: bool, tile_size: int, tile_stride: int
     ) -> torch.Tensor:
+        
         if tiled and (lq.size(2) < tile_size or lq.size(3) < tile_size):
             print("[SwinIR]: the input size is tiny and unnecessary to tile.")
             tiled = False
+            
         if tiled:
             if tile_size % 64 != 0:
                 raise ValueError("SwinIR (cleaner) tile size must be a multiple of 64")

@@ -56,4 +56,5 @@ class BSRInferenceLoop(InferenceLoop):
             lq = lq.resize(
                 tuple(int(x * self.args.upscale) for x in lq.size), Image.BICUBIC
             )
+        # breakpoint()
         return super().after_load_lq(lq)

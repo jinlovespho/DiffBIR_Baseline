@@ -133,6 +133,7 @@ class InferenceLoop:
         os.makedirs(self.save_dir, exist_ok=True)
 
     def load_lq(self) -> Generator[Image.Image, None, None]:
+        
         img_exts = [".png", ".jpg", ".jpeg"]
         assert os.path.isdir(
             self.args.input
@@ -160,21 +161,30 @@ class InferenceLoop:
             "bf16": torch.bfloat16,
         }[self.args.precision]
 
+        inf_time = []
+
         for lq in self.load_lq():
-            # prepare prompt
+            
+            start = torch.cuda.Event(enable_timing=True)
+            end = torch.cuda.Event(enable_timing=True)
+            start.record()
+
             with VRAMPeakMonitor("applying captioner"):
                 caption = self.captioner(lq)
+            print(f"caption: {caption}")
             pos_prompt = ", ".join(
                 [text for text in [caption, self.args.pos_prompt] if text]
             )
             neg_prompt = self.args.neg_prompt
+            
+            # breakpoint()
             lq = self.after_load_lq(lq)
 
-            # batch process
             n_samples = self.args.n_samples
             batch_size = self.args.batch_size
             num_batches = (n_samples + batch_size - 1) // batch_size
             samples = []
+
             for i in range(num_batches):
                 n_inputs = min((i + 1) * batch_size, n_samples) - i * batch_size
                 with torch.autocast(self.args.device, auto_cast_type):
@@ -206,8 +216,20 @@ class InferenceLoop:
                         self.args.eta,
                         self.args.order,
                     )
+                end.record()
+                torch.cuda.synchronize()
+                inf_time.append(start.elapsed_time(end) / 1000)
+
+                inf_time_avg = np.mean(inf_time)
+                print(f'len inf_time: {len(inf_time)}')
+                print('avg inf time: ', inf_time_avg)
+                print('-' * 30)
+
                 samples.extend(list(batch_samples))
             self.save(samples, pos_prompt, neg_prompt)
+                    
+        print(f"Total validation time: {np.sum(inf_time)} seconds")
+        print(f"Average validation time: {np.mean(inf_time)} seconds")
 
     def save(self, samples: List[np.ndarray], pos_prompt: str, neg_prompt: str) -> None:
         file_stem = self.loop_ctx["file_stem"]
